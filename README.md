@@ -1,34 +1,37 @@
 # Loomoya Desk
 
-> 桌面端：可双击启动的本地应用。
+**English** | [中文](./README.zh-CN.md)
 
-桌面端把本地控制台包装成一个独立应用：启动后只绑 `127.0.0.1`，摄取报告、资产评审、
-执行与基准都在本机跑，不联网也能用。判断逻辑只有一份，在 CLI 里，桌面端只负责启动与呈现。
+> Desktop app: a double-clickable local console.
 
-## 当前形态
+The desktop app packages the local console as a standalone application. It binds `127.0.0.1` only:
+ingestion reports, asset review, runs and benchmarks all happen on your machine and work offline.
+The rules engine lives in the CLI; the desktop app only launches and presents it.
 
-| 平台 | 状态 |
+## Current status
+
+| Platform | Status |
 | --- | --- |
-| macOS | 提供构建产物 |
-| Windows / Linux | 暂无，欢迎在 Issues 说明你的使用场景 |
+| macOS | Builds available |
+| Windows / Linux | Not yet — tell us your use case in Issues |
 
-也可以不开应用，直接用命令行生成启动器：
+You can skip the app and generate a launcher from the CLI:
 
 ```bash
 npm i -g loomoya-cli
-loomoya desktop .          # 生成可双击启动的启动器
-loomoya ui . --open        # 或直接起本地控制台并打开浏览器
+loomoya desktop .          # generate a double-clickable launcher
+loomoya ui . --open        # or start the local console and open the browser
 ```
 
-## 相关仓库
+## Related repositories
 
 | | |
 | --- | --- |
 | CLI | https://github.com/loomoya/cli |
-| 编辑器扩展与 LSP | https://github.com/loomoya/ide |
-| 云端 | https://github.com/loomoya/cloud |
+| Editor extensions and LSP | https://github.com/loomoya/ide |
+| Cloud | https://github.com/loomoya/cloud |
 
-## 反馈
+## Feedback
 
-- 安装、启动、窗口与打包问题：在本仓库开 Issue
-- 安全问题：**不要开公开 Issue**，见 [SECURITY.md](./SECURITY.md)
+- Install, launch, window and packaging issues: open an issue here
+- Security issues: **do not open a public issue**, see [SECURITY.md](./SECURITY.md)
