@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 编辑器扩展与 LSP
+    url: https://github.com/loomoya/ide/issues
+    about: VS Code / JetBrains 扩展与 LSP 相关问题请到 ide 仓库
+  - name: CLI 问题
+    url: https://github.com/loomoya/cli/issues
+    about: 命令行行为、摄取与编译相关问题请到 cli 仓库
+  - name: 安全问题
+    url: https://github.com/loomoya/desk/blob/main/SECURITY.md
+    about: 漏洞请勿公开提交

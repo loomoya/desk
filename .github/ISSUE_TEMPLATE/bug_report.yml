@@ -1,0 +1,64 @@
+name: 桌面端问题
+description: 安装、启动、窗口或打包相关的问题
+title: "[Desk] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows
+        - Linux
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      placeholder: 启动方式、是否弹出窗口、期望与实际结果
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: 版本
+      description: 桌面端版本与 `loomoya --version`
+      placeholder: desk 0.1.0 / loomoya 0.3.4
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: 系统版本
+      placeholder: macOS 15.2 arm64
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或截图
+      description: 控制台输出、崩溃日志或截图；注意去掉令牌与隐私信息
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我已搜索过现有 Issue
+          required: true
